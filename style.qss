@@ -1,0 +1,38 @@
+QWidget { color:#203d34; font:15px "Arial"; }
+QWidget#main,QDialog { background:#f4f5ef; }
+QLabel { background:transparent; }
+QLabel#logo { color:white; background:#247251; border-radius:13px;
+    font-size:26px; font-weight:bold; padding:6px 12px; }
+QLabel#title { font-size:26px; font-weight:bold; }
+QLabel#head { font-size:19px; font-weight:bold; }
+QLabel#muted { font-size:14px; color:#596e65; }
+QLabel#tag { font-weight:bold; color:#20704e; }
+QLabel#alert { color:#ab3c20; font-weight:bold; }
+QFrame#card { background:white; border:1px solid #d9e2d9; border-radius:16px; }
+QFrame#total { background:#164f3f; border-radius:16px; }
+QLabel#light { color:#d8efe1; }
+QLabel#number { font-size:34px; font-weight:bold; color:white; }
+QLabel#note { color:#ffe2a6; font-weight:bold; }
+QComboBox,QLineEdit,QDateEdit,QPushButton {
+    background:white; border:1px solid #ccd8d0; border-radius:8px;
+    padding:5px 9px; min-height:25px; }
+QComboBox:focus,QLineEdit:focus,QDateEdit:focus { border-color:#1c7753; }
+QPushButton { font-weight:bold; padding:5px 13px; }
+QPushButton:hover { background:#e5f1e9; }
+QPushButton#action { background:#22734f; color:white; border:1px solid #22734f; }
+QPushButton#action:hover { background:#15573b; }
+QPushButton#remove { color:#99442e; background:#fff5ea; border-color:#fff5ea; }
+QPushButton#remove:hover { background:#ffe1cc; }
+QPushButton:disabled { background:#f4f5f2; color:#94a09a; border-color:#edeFEB; }
+QCheckBox { spacing:10px; font-size:16px; padding:6px 0px; }
+QCheckBox:checked { color:#617769; }
+QCheckBox::indicator { width:21px; height:21px; }
+QProgressBar { border:0; background:#e5eee8; border-radius:4px; }
+QProgressBar::chunk { background:#4d966a; border-radius:4px; }
+QScrollArea,QWidget#sheet { border:none; background:transparent; }
+QAbstractItemView { selection-background-color:#22734f; selection-color:white; }
+QComboBox::drop-down,QDateEdit::drop-down { border:none; width:24px; }
+QComboBox::down-arrow,QDateEdit::down-arrow {
+    image:url(icons:arrow.svg); width:14px; height:10px; }
+QPushButton#action:disabled,QPushButton#remove:disabled {
+    color:#94a09a; background:#f4f5f2; border-color:#edefeb; }

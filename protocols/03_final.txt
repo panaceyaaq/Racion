@@ -1,0 +1,31 @@
+test_10_zero (test_app.Logic.test_10_zero) ... ok
+test_11_precision (test_app.Logic.test_11_precision) ... ok
+test_12_recipes_off (test_app.Logic.test_12_recipes_off) ... ok
+test_13_shopping_off (test_app.Logic.test_13_shopping_off) ... ok
+test_14_energy_off (test_app.Logic.test_14_energy_off) ... ok
+test_15_limit (test_app.Logic.test_15_limit) ... ok
+test_16_missing_last (test_app.Logic.test_16_missing_last) ... ok
+test_01_menu (test_app.Screen.test_01_menu) ... This plugin does not support propagateSizeHints()
+ok
+test_02_marks (test_app.Screen.test_02_marks) ... This plugin does not support propagateSizeHints()
+ok
+test_03_invalid (test_app.Screen.test_03_invalid) ... This plugin does not support propagateSizeHints()
+ok
+test_04_dates (test_app.Screen.test_04_dates) ... This plugin does not support propagateSizeHints()
+ok
+test_05_yogurt (test_app.Screen.test_05_yogurt) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_06_large_input (test_app.Screen.test_06_large_input) ... This plugin does not support propagateSizeHints()
+ok
+test_07_new_recipe (test_app.Screen.test_07_new_recipe) ... This plugin does not support propagateSizeHints()
+ok
+test_08_remove_return (test_app.Screen.test_08_remove_return) ... This plugin does not support propagateSizeHints()
+ok
+test_09_storage (test_app.Screen.test_09_storage) ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.303s
+
+OK
